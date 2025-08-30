@@ -1,0 +1,7 @@
+cameras:
+  cam1:
+    source: 0        # First webcam (0 = default camera)
+  cam2:
+    source: 1        # Second webcam (if connected)
+  file1:
+    source: "example.mp4"   # Replace with path to a video file
